@@ -1,0 +1,5065 @@
+{
+  "source_sha256": {
+    "Erdos1033Next.lean": "4bc6c70567a11457b5f679b25eea686beb63840a4d070fa067db6a8bc349509e",
+    "Erdos1033NextV2.lean": "edc1ec69fe10ce8d3d33980c09851c5295e498d8cd57841e97f984069885debb",
+    "Erdos1033Sharp.lean": "2350a544eb3749ec96fa8a886823ae10c4d447023c5094cb537f6b40a6422420",
+    "ci/Statements.lean": "669200857245d5ecf333c5ea495204e98e71975d2f679f930b26b22e6a14d572",
+    "ci/replay.py": "6b46bab887e46ea80b4b8ad3d53b5f894d31ab28552a838e70ee97a9257ab366"
+  },
+  "proofs": {
+    "Erdos1033Sharp.lean": {
+      "Erdos1033Sharp.C13_triangle_free": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.C13_triangle_free._simp_1_3": [
+        "propext"
+      ],
+      "Erdos1033Sharp.Vertex.mk.inj": [],
+      "Erdos1033Sharp.Vertex.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033Sharp.Vertex.mk.sizeOf_spec": [],
+      "Erdos1033Sharp.adjB_irrefl": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adjB_irrefl._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adjB_symm": [
+        "propext"
+      ],
+      "Erdos1033Sharp.adj_grp_rules": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_grp_rules._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_grp_rules._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_grp_rules._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_grp_rules._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_irrefl": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.adj_symm": [
+        "propext"
+      ],
+      "Erdos1033Sharp.beats_Z25701942": [],
+      "Erdos1033Sharp.blowup_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.blowup_tri_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.degH.eq_1": [],
+      "Erdos1033Sharp.degH_eq_Dtab": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.degree_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.edges_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.edges_gt_turan_all_t": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.edges_gt_turan_all_t._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.handshake": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.margin_gt_22_100000": [],
+      "Erdos1033Sharp.strictly_below_bollobas_erdos": [],
+      "Erdos1033Sharp.sumRange.eq_1": [],
+      "Erdos1033Sharp.sumRange.eq_2": [],
+      "Erdos1033Sharp.sumRange.eq_def": [],
+      "Erdos1033Sharp.sumRange.match_1.congr_eq_1": [],
+      "Erdos1033Sharp.sumRange.match_1.congr_eq_2": [],
+      "Erdos1033Sharp.sumRange_mul": [
+        "propext"
+      ],
+      "Erdos1033Sharp.sumV.eq_1": [],
+      "Erdos1033Sharp.sumV_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.sumV_lift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.sumV_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.sum_w": [],
+      "Erdos1033Sharp.sum_wD": [],
+      "Erdos1033Sharp.total.eq_1": [],
+      "Erdos1033Sharp.total_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.total_add._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.total_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.total_range": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.total_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.tri_le._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Sharp.vertexCount_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Sharp.0.Erdos1033Sharp.sumRange.match_1.eq_1": [],
+      "_private.Erdos1033Sharp.0.Erdos1033Sharp.sumRange.match_1.eq_2": []
+    },
+    "Erdos1033Next.lean": {
+      "Erdos1033Next.Graph.Triangle.eq_1": [],
+      "Erdos1033Next.Graph.edges.eq_1": [],
+      "Erdos1033Next.Graph.handshake": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Graph.handshake._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Graph.handshake._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Graph.loopless": [],
+      "Erdos1033Next.Graph.mk.congr_simp": [],
+      "Erdos1033Next.Graph.mk.inj": [],
+      "Erdos1033Next.Graph.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033Next.Graph.mk.sizeOf_spec": [],
+      "Erdos1033Next.Graph.symm": [],
+      "Erdos1033Next.Part.A.sizeOf_spec": [],
+      "Erdos1033Next.Part.B.sizeOf_spec": [],
+      "Erdos1033Next.Part.I.sizeOf_spec": [],
+      "Erdos1033Next.Part.L.sizeOf_spec": [],
+      "Erdos1033Next.Part.R.sizeOf_spec": [],
+      "Erdos1033Next.Part.Z.sizeOf_spec": [],
+      "Erdos1033Next.Pattern.abz.eq_1": [],
+      "Erdos1033Next.Pattern.alr.eq_1": [],
+      "Erdos1033Next.Pattern.attain_abz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_abz._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.attain_alr._simp_1_21": [],
+      "Erdos1033Next.Pattern.blocks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_19": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_20": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_21": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.blocks._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.deg.eq_1": [],
+      "Erdos1033Next.Pattern.deg.eq_2": [],
+      "Erdos1033Next.Pattern.deg.eq_3": [],
+      "Erdos1033Next.Pattern.deg.eq_4": [],
+      "Erdos1033Next.Pattern.deg.eq_5": [],
+      "Erdos1033Next.Pattern.deg.eq_6": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_1": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_2": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_3": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_4": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_5": [],
+      "Erdos1033Next.Pattern.deg.match_1.congr_eq_6": [],
+      "Erdos1033Next.Pattern.degree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.degree._simp_1_3": [],
+      "Erdos1033Next.Pattern.edge_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.graph._proof_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.graph._proof_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.graph.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_1.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_2.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_3.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_4.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_5.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link._sparseCasesOn_6.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.eq_def": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.link.match_1.congr_eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033Next.Pattern.mk.congr_simp": [],
+      "Erdos1033Next.Pattern.mk.inj": [],
+      "Erdos1033Next.Pattern.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033Next.Pattern.mk.sizeOf_spec": [],
+      "Erdos1033Next.Pattern.order.eq_1": [],
+      "Erdos1033Next.Pattern.part.eq_1": [],
+      "Erdos1033Next.Pattern.pk": [],
+      "Erdos1033Next.Pattern.qh": [],
+      "Erdos1033Next.Pattern.scale.eq_1": [],
+      "Erdos1033Next.Pattern.scale_abz": [
+        "propext"
+      ],
+      "Erdos1033Next.Pattern.scale_alr": [
+        "propext"
+      ],
+      "Erdos1033Next.Pattern.scale_order": [
+        "propext"
+      ],
+      "Erdos1033Next.Pattern.scale_volume": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.scale_volume._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.triangle_types._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.Pattern.volume.eq_1": [],
+      "Erdos1033Next.Pattern.w.eq_1": [],
+      "Erdos1033Next.Pattern.x.eq_1": [],
+      "Erdos1033Next.Pattern.y.eq_1": [],
+      "Erdos1033Next.all_large": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.arithmetic": [],
+      "Erdos1033Next.below_threshold": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.below_threshold._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.below_threshold._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.best._proof_1": [],
+      "Erdos1033Next.best._proof_2": [],
+      "Erdos1033Next.block.eq_1": [],
+      "Erdos1033Next.block_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.block_congr": [
+        "Quot.sound"
+      ],
+      "Erdos1033Next.block_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.boundary_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.boundary_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.compact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.determinant_nonneg._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.exactly_one_over": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.exactly_one_over._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.exactly_one_over._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_interval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.family_lower._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.gap_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.has_triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.has_triangle._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.has_triangle._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.large_gap._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.one_extra_edge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.padding_margin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.padding_margin._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.padding_margin._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.padding_margin._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_attained": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_attained._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_attained._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_attained._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_attained._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.pattern_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.realization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.realization._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.sharp_multiples": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.small_gap._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.total.eq_1": [],
+      "Erdos1033Next.total_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.total_add._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.total_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.total_empty": [],
+      "Erdos1033Next.total_step": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.total_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.trim": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.trim._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.trim._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.trim._simp_1_2": [
+        "propext"
+      ],
+      "Erdos1033Next.window.eq_1": [],
+      "Erdos1033Next.window_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_count._simp_1_3": [],
+      "Erdos1033Next.window_period": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_period._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_period._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_period._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_period._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033Next.window_period._simp_1_7": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_1": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_2": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_3": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_4": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_5": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.deg.match_1.eq_6": [],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.Pattern.link.match_1.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.cap_empty_z._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.clear_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.clear_scale._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.integer_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.integer_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.integer_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mantel_quad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mantel_quad._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mantel_quad._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mantel_quad._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mantel_quad._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.max_on_fin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.max_on_fin._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mul_difference": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.mul_difference._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_abz._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.no_alr._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.positive_x._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quad_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quad_floor._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quad_floor._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quad_floor._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quota": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quota._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quota._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.quota._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.realized_bound._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_H_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_H_upper._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_U_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_U_lower._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_U_lower._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_U_lower._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_U_lower._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_c_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_c_bounds._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_cancel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interp._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interp._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interp._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interval._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interval._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interval._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_interval._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_side._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.small_square._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.square_nn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.square_nn._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.square_nn._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.square_nn._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.total_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.total_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.trans_lt_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.trans_lt_le._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.unscale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033Next.0.Erdos1033Next.upper_certificate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "Erdos1033NextV2.lean": {
+      "Erdos1033NextV2.Averaging.averaged": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.averaged._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.col.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mass.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mass_col": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mass_col._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mass_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mass_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.mul_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.reduction._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.rich_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.rich_floor._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.row.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.row_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.row_bound._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.sum_congr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.sum_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.sum_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.sum_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_cap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_cap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_square._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_square._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Averaging.weighted_square._simp_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.charge._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.clip.eq_1": [],
+      "Erdos1033NextV2.Charge.Kernel.clip_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.clip_pair._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.clip_pair._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.clip_pair._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.clip_pair._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.decompose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.decompose._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.decompose._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.deficit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.deficit._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.deficit._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.deficit._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.deficit._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.dissipate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.dissipate._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.dissipate._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.dissipate._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.dissipate._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.hd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.hd1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.hw": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.hx": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.max_or_nonpos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.max_or_nonpos._proof_1_1": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.max_or_nonpos._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.max_or_nonpos._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.max_or_nonpos._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.mk.inj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.mk.injEq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.mk.sizeOf_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.nonpos._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.point._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.reduce._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.t_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.Kernel.u.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_add._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_add._proof_1_3": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Charge.sum_add._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_mono._proof_1_1": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Charge.sum_mono._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_mul_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_sub._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_sub._proof_1_3": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Charge.sum_sub._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Charge.sum_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Part.A.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Part.B.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Part.I.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Part.L.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Part.R.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Part.Z.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Pattern.abz.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.alr.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.attain_abz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_abz._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.attain_alr._simp_1_21": [],
+      "Erdos1033NextV2.Five.Pattern.blocks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_19": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_20": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_21": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.blocks._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_2": [],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_3": [],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_4": [],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_5": [],
+      "Erdos1033NextV2.Five.Pattern.deg.eq_6": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_2": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_3": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_4": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_5": [],
+      "Erdos1033NextV2.Five.Pattern.deg.match_1.congr_eq_6": [],
+      "Erdos1033NextV2.Five.Pattern.degree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.degree._simp_1_3": [],
+      "Erdos1033NextV2.Five.Pattern.edge_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.graph._proof_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.graph._proof_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.graph.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_1.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_2.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_3.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_4.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_5.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link._sparseCasesOn_6.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.eq_def": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.link.match_1.congr_eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Five.Pattern.mk.congr_simp": [],
+      "Erdos1033NextV2.Five.Pattern.mk.inj": [],
+      "Erdos1033NextV2.Five.Pattern.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Five.Pattern.mk.sizeOf_spec": [],
+      "Erdos1033NextV2.Five.Pattern.order.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.part.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.pk": [],
+      "Erdos1033NextV2.Five.Pattern.qh": [],
+      "Erdos1033NextV2.Five.Pattern.triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.triangle_types._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.Pattern.volume.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.w.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.x.eq_1": [],
+      "Erdos1033NextV2.Five.Pattern.y.eq_1": [],
+      "Erdos1033NextV2.Five.comparison": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.family_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_attained": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_attained._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_attained._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_attained._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_attained._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.pattern_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Five.tighter._proof_1": [],
+      "Erdos1033NextV2.Graph.Triangle.eq_1": [],
+      "Erdos1033NextV2.Graph.edges.eq_1": [],
+      "Erdos1033NextV2.Graph.handshake": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Graph.handshake._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Graph.handshake._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Graph.loopless": [],
+      "Erdos1033NextV2.Graph.mk.congr_simp": [],
+      "Erdos1033NextV2.Graph.mk.inj": [],
+      "Erdos1033NextV2.Graph.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Graph.mk.sizeOf_spec": [],
+      "Erdos1033NextV2.Graph.symm": [],
+      "Erdos1033NextV2.Seven.Params.abz.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.amm.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.attain_abz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_19": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_20": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_21": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_23": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_24": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.attain_abz._simp_1_29": [],
+      "Erdos1033NextV2.Seven.Params.blocks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_19": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_20": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_21": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_23": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_24": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_25": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_26": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_27": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_28": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_29": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_30": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_31": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_32": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_33": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_34": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_35": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_36": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_37": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.blocks._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.clique._simp_1_25": [],
+      "Erdos1033NextV2.Seven.Params.collapse._proof_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.collapse._proof_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.collapse.eq_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.collapse_counts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.collapse_counts._proof_1_23": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.deg.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_2": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_3": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_4": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_5": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_6": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_7": [],
+      "Erdos1033NextV2.Seven.Params.deg.eq_8": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_1": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_2": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_3": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_4": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_5": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_6": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_7": [],
+      "Erdos1033NextV2.Seven.Params.deg.match_1.congr_eq_8": [],
+      "Erdos1033NextV2.Seven.Params.degree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.degree._simp_1_6": [],
+      "Erdos1033NextV2.Seven.Params.edge_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.graph._proof_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.graph._proof_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.graph.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.l.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_1.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_2.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_3.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_4.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_5.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_6.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_7.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link._sparseCasesOn_8.else_eq": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_14": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_15": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_16": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_17": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_18": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_19": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_20": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_21": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_22": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_23": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.eq_def": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_14": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_15": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_16": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_17": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_18": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_19": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_20": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_21": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_22": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_23": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.link.match_1.congr_eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.mid.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.mk.congr_simp": [],
+      "Erdos1033NextV2.Seven.Params.mk.inj": [],
+      "Erdos1033NextV2.Seven.Params.mk.injEq": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Seven.Params.mk.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Params.mmm.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.no_gain": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.no_gain._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.order.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.part.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.pk": [],
+      "Erdos1033NextV2.Seven.Params.qh": [],
+      "Erdos1033NextV2.Seven.Params.r.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.scale.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.scale_degree": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Seven.Params.scale_order": [
+        "propext"
+      ],
+      "Erdos1033NextV2.Seven.Params.scale_volume": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.scale_volume._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.Seven.Params.triangle_types": [
+        "propext",
+        "Classical.choice"
+      ],
+      "Erdos1033NextV2.Seven.Params.u.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.v.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.volume.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.x.eq_1": [],
+      "Erdos1033NextV2.Seven.Params.y.eq_1": [],
+      "Erdos1033NextV2.Seven.Part.A.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.B.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.I.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.L.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.R.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.U.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.V.sizeOf_spec": [],
+      "Erdos1033NextV2.Seven.Part.Z.sizeOf_spec": [],
+      "Erdos1033NextV2.all_large": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.arithmetic": [],
+      "Erdos1033NextV2.below_cutoff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.best._proof_1": [],
+      "Erdos1033NextV2.best._proof_2": [],
+      "Erdos1033NextV2.block.eq_1": [],
+      "Erdos1033NextV2.block_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.block_congr": [
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.block_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.boundary_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.boundary_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.determinant_nonneg._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.exactly_one_over": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.exactly_one_over._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.exactly_one_over._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.family_lower._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.gap_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.has_triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.has_triangle._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.has_triangle._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.large_gap._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.outside_edge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.outside_edge._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.outside_edge._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.padding_margin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.padding_margin._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.padding_margin._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.padding_margin._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.realization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.realization._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.sharp_multiples": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.small_gap._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.total.eq_1": [],
+      "Erdos1033NextV2.total_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.total_add._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.total_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.total_empty": [],
+      "Erdos1033NextV2.total_step": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.total_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.trim": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.trim._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.trim._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.trim._simp_1_2": [
+        "propext"
+      ],
+      "Erdos1033NextV2.window.eq_1": [],
+      "Erdos1033NextV2.window_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_count._simp_1_3": [],
+      "Erdos1033NextV2.window_period": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_period._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_period._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_period._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_period._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos1033NextV2.window_period._simp_1_7": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Averaging.product_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Averaging.product_nonneg._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Averaging.product_nonneg._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_1": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_2": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_3": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_4": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_5": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.deg.match_1.eq_6": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.Pattern.link.match_1.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.clear_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.clear_scale._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.integer_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.integer_lower._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.integer_lower._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.mul_difference": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.mul_difference._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.positive_x._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.trans_lt_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.trans_lt_le._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Five.unscale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_1": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_2": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_3": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_4": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_5": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_6": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_7": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.deg.match_1.eq_8": [],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_1": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_10": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_11": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_12": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_13": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_14": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_15": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_16": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_17": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_18": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_19": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_2": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_20": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_21": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_22": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_23": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_3": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_4": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_5": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_6": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_7": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_8": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.Seven.Params.link.match_1.eq_9": [
+        "propext",
+        "Classical.choice"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.cap_empty_z._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.charged_gap._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.mantel_quad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.mantel_quad._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.mantel_quad._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.mantel_quad._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.mantel_quad._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.max_on_fin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.max_on_fin._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_abz._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.no_alr._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quad_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quad_floor._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quad_floor._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quad_floor._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quota": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quota._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quota._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.quota._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.realized_bound._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_H_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_H_upper._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_U_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_U_lower._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_U_lower._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_U_lower._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_U_lower._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_c_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_c_bounds._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_cancel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interp._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interp._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interp._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interval._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interval._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interval._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_interval._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_side._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.small_square._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.square_nn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.square_nn._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.square_nn._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.square_nn._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.total_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "_private.Erdos1033NextV2.0.Erdos1033NextV2.total_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "ci/Statements.lean": {
+      "Claims.Next.below_threshold": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Next.certificate": [],
+      "Claims.Next.compact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Next.exactly_one_over": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Next.family_interval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Next.one_extra_edge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Next.sharp_multiples": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.below_cutoff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.certificate": [],
+      "Claims.NextV2.comparison": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.family_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.no_gain": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.outside_edge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.rich_floor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.NextV2.sharp_multiples": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Sharp.beats_Z25701942": [],
+      "Claims.Sharp.blowup_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Sharp.degree_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Claims.Sharp.margin_gt_22_100000": []
+    }
+  },
+  "smoke": [
+    {
+      "source": "ci/replay.py",
+      "args": [],
+      "stdout_sha256": "c8ffda116fa4818177c54f52f3c094341ebee4640518a10320d85c02a0bfa1b6",
+      "stdout_lines": 15,
+      "stdout_bytes": 2148,
+      "stderr": ""
+    }
+  ]
+}
